@@ -1,0 +1,97 @@
+The following nullable warnings are present in NServiceBus.Persistence.AzureTable.csproj.
+Changes that make this list longer should not be approved.
+-----
+
+src/NServiceBus.Persistence.AzureTable/Config/TableEntityPartitionKey.cs
+  CS8765: Nullability of type of parameter 'obj' doesn't match overridden member (possibly because of nullability attributes).
+
+src/NServiceBus.Persistence.AzureTable/Outbox/OutboxPersister.cs
+  CS8603: Possible null reference return.
+
+src/NServiceBus.Persistence.AzureTable/Outbox/OutboxRecord.cs
+  CS8603: Possible null reference return.
+  CS8618: Non-nullable property 'DispatchedAt' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+  CS8618: Non-nullable property 'Headers' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+  CS8618: Non-nullable property 'MessageId' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+  CS8618: Non-nullable property 'Options' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+  CS8618: Non-nullable property 'PartitionKey' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+  CS8618: Non-nullable property 'RowKey' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+
+src/NServiceBus.Persistence.AzureTable/Outbox/OutboxStorage.cs
+  CS8604: Possible null reference argument for parameter 'tableClientHolderResolver' in 'OutboxPersister.OutboxPersister(string endpointName, TableClientHolderResolver tableClientHolderResolver, TableCreator tableCreator)'.
+  CS8604: Possible null reference argument for parameter 'tableCreator' in 'OutboxPersister.OutboxPersister(string endpointName, TableClientHolderResolver tableClientHolderResolver, TableCreator tableCreator)'.
+
+src/NServiceBus.Persistence.AzureTable/Outbox/OutboxTableExtensions.cs
+  CS8603: Possible null reference return.
+
+src/NServiceBus.Persistence.AzureTable/Outbox/PendingTransportOperationsExtensions.cs
+  CS8604: Possible null reference argument for parameter 'field' in 'MemberExpression Expression.Field(Expression? expression, FieldInfo field)'.
+
+src/NServiceBus.Persistence.AzureTable/Outbox/ReadOnlyMemoryConverter.cs
+  CS8600: Converting null literal or possible null value to non-nullable type.
+  CS8602: Dereference of a possibly null reference.
+  CS8603: Possible null reference return.
+  CS8604: Possible null reference argument for parameter 's' in 'byte[] Convert.FromBase64String(string s)'.
+  CS8765: Nullability of type of parameter 'existingValue' doesn't match overridden member (possibly because of nullability attributes).
+  CS8765: Nullability of type of parameter 'value' doesn't match overridden member (possibly because of nullability attributes).
+
+src/NServiceBus.Persistence.AzureTable/Outbox/SetAsDispatchedHolder.cs
+  CS8618: Non-nullable property 'Record' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+  CS8618: Non-nullable property 'TableClientHolder' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+
+src/NServiceBus.Persistence.AzureTable/SagaPersisters/AzureSagaPersister.cs
+  CS8603: Possible null reference return.
+  CS8604: Possible null reference argument for parameter 'entity' in 'TSagaData TableEntityExtensions.ToSagaData<TSagaData>(TableEntity entity, JsonSerializer jsonSerializer, Func<TextReader, JsonReader> readerCreator)'.
+
+src/NServiceBus.Persistence.AzureTable/SagaPersisters/SagaIdGenerator.cs
+  CS8600: Converting null literal or possible null value to non-nullable type.
+  CS8604: Possible null reference argument for parameter 'sagaEntityTypeFullName' in 'Guid SagaIdGenerator.Generate(string sagaEntityTypeFullName, SagaCorrelationProperty correlationProperty)'.
+
+src/NServiceBus.Persistence.AzureTable/SagaPersisters/TableEntityExtensions.cs
+  CS8602: Dereference of a possibly null reference.
+  CS8603: Possible null reference return.
+  CS8604: Possible null reference argument for parameter 'arg1' in 'void Action<object, object>.Invoke(object arg1, object arg2)'.
+  CS8604: Possible null reference argument for parameter 'arg2' in 'void Action<object, object>.Invoke(object arg1, object arg2)'.
+  CS8604: Possible null reference argument for parameter 'entity' in 'bool TableEntityExtensions.TrySetNullable(TableEntity tableEntity, object entity, PropertyAccessor setter)'.
+  CS8604: Possible null reference argument for parameter 'method' in 'MethodCallExpression Expression.Call(Expression? instance, MethodInfo method)'.
+  CS8604: Possible null reference argument for parameter 'method' in 'MethodCallExpression Expression.Call(Expression? instance, MethodInfo method, params Expression[]? arguments)'.
+  CS8625: Cannot convert null literal to non-nullable reference type.
+
+src/NServiceBus.Persistence.AzureTable/Subscriptions/AzureSubscriptionStorage.cs
+  CS8618: Non-nullable field 'Cache' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable.
+  CS8618: Non-nullable field 'Subscribers' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable.
+  CS8767: Nullability of reference types in type of parameter 'x' of 'bool SubscriberComparer.Equals(Subscriber x, Subscriber y)' doesn't match implicitly implemented member 'bool IEqualityComparer<Subscriber>.Equals(Subscriber? x, Subscriber? y)' (possibly because of nullability attributes).
+  CS8767: Nullability of reference types in type of parameter 'y' of 'bool SubscriberComparer.Equals(Subscriber x, Subscriber y)' doesn't match implicitly implemented member 'bool IEqualityComparer<Subscriber>.Equals(Subscriber? x, Subscriber? y)' (possibly because of nullability attributes).
+
+src/NServiceBus.Persistence.AzureTable/Subscriptions/Subscription.cs
+  CS8618: Non-nullable property 'EndpointName' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+  CS8618: Non-nullable property 'PartitionKey' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+  CS8618: Non-nullable property 'RowKey' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+  CS8765: Nullability of type of parameter 'obj' doesn't match overridden member (possibly because of nullability attributes).
+
+src/NServiceBus.Persistence.AzureTable/Subscriptions/SubscriptionStorageInstallerSettings.cs
+  CS8618: Non-nullable property 'TableName' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+
+src/NServiceBus.Persistence.AzureTable/SynchronizedStorage/AzureStorageSynchronizedStorageSession.cs
+  CS8618: Non-nullable field 'session' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable.
+
+src/NServiceBus.Persistence.AzureTable/SynchronizedStorage/Operation.cs
+  CS8603: Possible null reference return.
+
+src/NServiceBus.Persistence.AzureTable/SynchronizedStorage/StorageSession.cs
+  CS8603: Possible null reference return.
+
+src/NServiceBus.Persistence.AzureTable/SynchronizedStorage/SynchronizedStorageInstallerSettings.cs
+  CS8618: Non-nullable property 'TableName' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+
+src/NServiceBus.Persistence.AzureTable/SynchronizedStorage/TableBatchResultExtensions.cs
+  CS8600: Converting null literal or possible null value to non-nullable type.
+  CS8602: Dereference of a possibly null reference.
+
+src/NServiceBus.Persistence.AzureTable/SynchronizedStorage/TableClientHolderResolver.cs
+  CS8603: Possible null reference return.
+
+src/NServiceBus.Persistence.AzureTable/Testing/TestableAzureTableStorageSession.cs
+  CS8618: Non-nullable property 'Batch' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+  CS8618: Non-nullable property 'NServiceBus.Persistence.AzureTable.IWorkWithSharedTransactionalBatch.CurrentContextBag' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+  CS8618: Non-nullable property 'Table' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
