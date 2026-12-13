@@ -1,0 +1,21 @@
+The following trimming warnings are present in NServiceBus.Persistence.AzureTable.csproj.
+Changes that make this list longer should not be approved.
+-----
+
+src/NServiceBus.Persistence.AzureTable/Outbox/OutboxRecord.cs
+  IL2026: Using member 'Newtonsoft.Json.JsonConvert.DeserializeObject<T>(String, params JsonConverter[])' which has 'RequiresUnreferencedCodeAttribute' can break functionality when trimming application code. Newtonsoft.Json relies on reflection over types that may be removed when trimming.
+  IL2026: Using member 'Newtonsoft.Json.JsonConvert.SerializeObject(Object, Formatting, params JsonConverter[])' which has 'RequiresUnreferencedCodeAttribute' can break functionality when trimming application code. Newtonsoft.Json relies on reflection over types that may be removed when trimming.
+
+src/NServiceBus.Persistence.AzureTable/SagaPersisters/ConfigureAzureSagaStorage.cs
+  IL2026: Using member 'Newtonsoft.Json.JsonSerializer.Create(JsonSerializerSettings)' which has 'RequiresUnreferencedCodeAttribute' can break functionality when trimming application code. Newtonsoft.Json relies on reflection over types that may be removed when trimming.
+
+src/NServiceBus.Persistence.AzureTable/SagaPersisters/SagaIdGenerator.cs
+  IL2026: Using member 'Newtonsoft.Json.JsonConvert.SerializeObject(Object)' which has 'RequiresUnreferencedCodeAttribute' can break functionality when trimming application code. Newtonsoft.Json relies on reflection over types that may be removed when trimming.
+
+src/NServiceBus.Persistence.AzureTable/SagaPersisters/SagaStorage.cs
+  IL2026: Using member 'Newtonsoft.Json.JsonSerializer.Create()' which has 'RequiresUnreferencedCodeAttribute' can break functionality when trimming application code. Newtonsoft.Json relies on reflection over types that may be removed when trimming.
+
+src/NServiceBus.Persistence.AzureTable/SagaPersisters/TableEntityExtensions.cs
+  IL2067: 'type' argument does not satisfy 'DynamicallyAccessedMemberTypes.PublicParameterlessConstructor' in call to 'System.Activator.CreateInstance(Type)'. The parameter 'sagaDataType' of method 'NServiceBus.Persistence.AzureTable.TableEntityExtensions.ToSagaData(Type, TableEntity, JsonSerializer, Func<TextReader, JsonReader>)' does not have matching annotations. The source value must declare at least the same requirements as those declared on the target location it is assigned to.
+  IL2070: 'this' argument does not satisfy 'DynamicallyAccessedMemberTypes.PublicProperties' in call to 'System.Type.GetProperties(BindingFlags)'. The parameter 'dataType' of method 'lambda expression' does not have matching annotations. The source value must declare at least the same requirements as those declared on the target location it is assigned to.
+  IL2090: 'this' argument does not satisfy 'DynamicallyAccessedMemberTypes.PublicProperties' in call to 'System.Type.GetProperty(String)'. The generic parameter 'TSagaData' of 'NServiceBus.Persistence.AzureTable.TableEntityExtensions.BuildWherePropertyQuery<TSagaData>(SagaCorrelationProperty)' does not have matching annotations. The source value must declare at least the same requirements as those declared on the target location it is assigned to.
